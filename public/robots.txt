@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aurum-advisory.vercel.app/sitemap.xml
