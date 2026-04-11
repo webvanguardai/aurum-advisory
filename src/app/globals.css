@@ -3,59 +3,50 @@
 @tailwind utilities;
 
 :root {
-  --gold: #c9a84c;
-  --gold-light: #e2c97e;
-  --dark: #0a0a0f;
-  --dark-card: #111118;
-  --dark-border: #1e1e2a;
+  --bg-primary: #0F1117;
+  --bg-card: #161922;
+  --accent: #2A6B7C;
+  --accent-light: #358A9E;
+  --border: #1E2230;
 }
 
-html {
-  scroll-behavior: smooth;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  background-color: var(--dark);
+  background-color: var(--bg-primary);
+  color: #E8ECF1;
 }
 
-::selection {
-  background-color: rgba(201, 168, 76, 0.3);
-  color: white;
-}
-
-@layer utilities {
-  .text-gold {
-    color: var(--gold);
-  }
-  .bg-gold {
-    background-color: var(--gold);
-  }
-  .border-gold {
-    border-color: var(--gold);
-  }
-  .text-balance {
-    text-wrap: balance;
-  }
-}
-
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 6px;
-}
-::-webkit-scrollbar-track {
-  background: var(--dark);
-}
-::-webkit-scrollbar-thumb {
-  background: var(--gold);
-  border-radius: 3px;
-}
-
-/* Gradient overlay for hero */
 .hero-gradient {
   background: linear-gradient(
     135deg,
-    rgba(10, 10, 15, 0.95) 0%,
-    rgba(10, 10, 15, 0.7) 50%,
-    rgba(10, 10, 15, 0.85) 100%
+    rgba(15, 17, 23, 0.92) 0%,
+    rgba(15, 17, 23, 0.75) 40%,
+    rgba(42, 107, 124, 0.15) 100%
   );
+}
+
+@layer utilities {
+  .text-accent { color: var(--accent); }
+  .text-accent-light { color: var(--accent-light); }
+  .bg-accent { background-color: var(--accent); }
+  .bg-accent-light { background-color: var(--accent-light); }
+  .bg-dark-card { background-color: var(--bg-card); }
+  .border-dark { border-color: var(--border); }
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+/* Selection */
+::selection {
+  background-color: rgba(42, 107, 124, 0.4);
+  color: #fff;
 }
