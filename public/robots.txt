@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aurum-advisory.vercel.app/sitemap.xml
+Sitemap: https://aurum-advisory-jet.vercel.app/sitemap.xml

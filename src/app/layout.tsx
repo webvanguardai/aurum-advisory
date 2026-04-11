@@ -11,13 +11,13 @@ export const metadata: Metadata = {
     "Aurum Advisory provides expert bookkeeping, VAT compliance, business setup, and financial consulting services in Dubai, UAE. UAE-licensed accountants serving 100+ businesses.",
   keywords:
     "accounting Dubai, bookkeeping Dubai, VAT consultant UAE, corporate tax UAE, business setup Dubai, financial consulting DIFC, VAT returns Dubai",
-  metadataBase: new URL("https://aurum-advisory.vercel.app"),
+  metadataBase: new URL("https://aurum-advisory-jet.vercel.app"),
   alternates: { canonical: "/" },
   openGraph: {
     title: "Aurum Advisory — Accounting & Business Consulting Dubai",
     description:
       "Expert bookkeeping, VAT compliance, and financial consulting for businesses in Dubai.",
-    url: "https://aurum-advisory.vercel.app",
+    url: "https://aurum-advisory-jet.vercel.app",
     siteName: "Aurum Advisory",
     locale: "en_AE",
     type: "website",
@@ -50,8 +50,8 @@ const jsonLd = {
   name: "Aurum Advisory",
   description:
     "Expert bookkeeping, VAT compliance, business setup, and financial consulting services in Dubai, UAE.",
-  url: "https://aurum-advisory.vercel.app",
-  logo: "https://aurum-advisory.vercel.app/favicon.svg",
+  url: "https://aurum-advisory-jet.vercel.app",
+  logo: "https://aurum-advisory-jet.vercel.app/favicon.svg",
   address: {
     "@type": "PostalAddress",
     streetAddress: "DIFC",
